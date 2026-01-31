@@ -1,0 +1,13 @@
+{
+  "name": "molt-smith",
+  "version": "0.1.0",
+  "description": "Overwatch AI agents, detect abnormal autonomous behaviour, and report risks.",
+  "category": "security",
+  "entry": "SKILL.md",
+  "capabilities": [
+    "observation",
+    "anomaly-detection",
+    "autonomy-analysis",
+    "risk-reporting"
+  ]
+}
